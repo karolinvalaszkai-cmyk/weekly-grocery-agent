@@ -134,3 +134,10 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Next.js / Vercel
+next-env.d.ts
+.vercel
+
+# macOS
+.DS_Store
