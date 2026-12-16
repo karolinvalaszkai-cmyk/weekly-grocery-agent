@@ -38,13 +38,30 @@ I'm a product designer learning to code.
 
 > **TO FILL IN (Karolin).** Anything still marked `[TODO]` is undecided: ask me, don't guess.
 
-- **Design principles:** [TODO]
-- **Colours:** [TODO]
-- **Typography:** [TODO]
-- **Spacing and layout:** [TODO]
+- **Design principles:** Timeless and minimal, with bold, large food photography as the hero.
+  - The interface stays monochrome so the photos carry the colour.
+- **Colours:** Black, white and soft greys only.
+  - White background, near-black text.
+  - Black for primary actions, such as Approve.
+  - Grey as the accent.
+  - Show agent states with icons, labels and font weight instead of colour. Functional colours may be added later.
+  - No decorative colours, gradients or heavy shadows.
+- **Photography:** Large, bold, free-licence photos.
+- **Typography:** Geist throughout, no other typefaces.
+  - Headlines are larger and bolder. Body text is regular.
+  - Hierarchy comes from size and weight only.
+- **Spacing and layout:** Airy, with generous white space and 48px between sections.
+  - The weekly view shows 2–3 recipes, each as a large photo card with 4 portions.
+  - Use compact rows only in the shopping list and basket.
 - **Components (buttons, cards, forms):** [TODO]
-- **Review and approve flow:** [TODO]
-- **Tone of voice and language:** [TODO]
+- **Review and approve flow:** Two clear steps.
+  1. Approve the recipes.
+  2. Approve the basket and price.
+  - Nothing is bought until the second approval.
+  - The user can go back and change the recipes at any point. If they do, the basket and price need approving again.
+- **Tone of voice:** Calm and practical. Short, clear and factual.
+  - Example: "Your week is ready. 3 recipes, 23 items, about €64. Review it before anything is ordered."
+- **App language:** English
 - **Accessibility:** [TODO]
 - **Mobile and desktop:** [TODO]
 - **Figma file:** [TODO]
