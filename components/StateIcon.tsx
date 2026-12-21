@@ -10,6 +10,8 @@ const drawings = {
   rejected: "M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13",
   failed: "M12 4 2.5 20h19zM12 10v4M12 17h.01",
   cancelled: `${circle}M9 9h6v6H9z`,
+  inWeek: "M5 12.5l4.5 4.5L19 7.5",
+  notInWeek: "M12 5v14M5 12h14",
 };
 
 export type Status = keyof typeof drawings;
