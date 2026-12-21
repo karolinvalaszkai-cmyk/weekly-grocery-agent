@@ -53,7 +53,13 @@ I'm a product designer learning to code.
 - **Spacing and layout:** Airy, with generous white space and 48px between sections.
   - The weekly view shows 2–3 recipes, each as a large photo card with 4 portions.
   - Use compact rows only in the shopping list and basket.
-- **Components (buttons, cards, forms):** [TODO]
+- **Components:**
+  - **Corners:** Rounded everywhere, always 12px (`rounded-xl`).
+  - **Primary button:** Solid black with white text.
+  - **Secondary button:** Outlined in black.
+  - **Meal card:** Large photo as the hero. The state is shown with an icon, a label and font weight, never colour.
+  - **While the agent is working:** Show a status line instead of a card. A meal card only exists once a meal has been picked.
+  - **Everything else:** [TODO]
 - **Review and approve flow:** Two clear steps.
   1. Approve the recipes.
   2. Approve the basket and price.
