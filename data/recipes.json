@@ -8,46 +8,66 @@
     "ingredients": [
       {
         "name": "Taco seasoning",
+        "nameDe": "Taco Gewürzmischung",
         "quantity": 1,
         "unit": "pack",
         "optional": false
       },
       {
         "name": "Minced meat",
+        "nameDe": "Rinderhackfleisch",
         "quantity": 500,
         "unit": "g",
         "optional": false
       },
       {
         "name": "Cucumber",
+        "nameDe": "Salatgurke",
         "quantity": 1,
         "unit": "piece",
         "optional": false
       },
       {
         "name": "Corn",
+        "nameDe": "Mais Dose",
         "quantity": 1,
         "unit": "can",
         "optional": false,
-        "note": "300 g can"
+        "notes": "300 g can"
       },
       {
         "name": "Salsa verde",
+        "nameDe": "Salsa Verde",
         "quantity": 1,
         "unit": "jar",
-        "optional": false
+        "optional": false,
+        "notes": "not sold at Rewe, buy elsewhere"
       },
       {
         "name": "Tortilla chips",
+        "nameDe": "Tortilla Chips gesalzen",
         "quantity": 200,
         "unit": "g",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "salted"
+        ]
+      },
+      {
+        "name": "Tortilla wraps",
+        "nameDe": "Tortilla Wraps",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": false,
+        "notes": "protein wraps are fine"
       },
       {
         "name": "Tomato",
-        "quantity": 2,
-        "unit": "piece",
-        "optional": true
+        "nameDe": "Tomaten",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": true,
+        "notes": "250 g pack"
       }
     ]
   },
@@ -60,47 +80,71 @@
     "ingredients": [
       {
         "name": "Fish sticks",
-        "quantity": 16,
+        "nameDe": "Fischstäbchen",
+        "quantity": 15,
         "unit": "piece",
         "optional": false,
-        "note": "about 450 g"
+        "notes": "about 450 g"
       },
       {
         "name": "Crème fraîche",
+        "nameDe": "Crème fraîche laktosefrei",
         "quantity": 150,
         "unit": "g",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "lactose-free"
+        ]
       },
       {
-        "name": "Saure Sahne",
-        "quantity": 100,
-        "unit": "g",
-        "optional": false
+        "name": "Lactose-free milk",
+        "nameDe": "Laktosefreie Milch",
+        "quantity": 2,
+        "unit": "tbsp",
+        "optional": false,
+        "notes": "thin the sauce",
+        "preferences": [
+          "lactose-free"
+        ]
       },
       {
         "name": "Mayo",
+        "nameDe": "Mayonnaise",
         "quantity": 2,
         "unit": "tbsp",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "brand: Heinz or Hellmann's"
+        ]
       },
       {
         "name": "Dill",
+        "nameDe": "Dill",
         "quantity": 1,
         "unit": "bunch",
         "optional": false,
-        "note": "or 2 tbsp frozen"
+        "notes": "or 2 tbsp frozen"
       },
       {
         "name": "Potatoes",
+        "nameDe": "Drillinge Kartoffeln",
         "quantity": 800,
         "unit": "g",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "small potatoes (Drillinge)"
+        ]
       },
       {
         "name": "Green peas (frozen)",
+        "nameDe": "Erbsen tiefgekühlt",
         "quantity": 300,
         "unit": "g",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "frozen",
+          "not organic"
+        ]
       }
     ]
   },
@@ -113,31 +157,39 @@
     "ingredients": [
       {
         "name": "Shrimp",
+        "nameDe": "Garnelen",
         "quantity": 400,
         "unit": "g",
         "optional": false
       },
       {
         "name": "Lemon",
+        "nameDe": "Zitrone",
         "quantity": 1,
         "unit": "piece",
         "optional": false
       },
       {
         "name": "Mayo",
+        "nameDe": "Mayonnaise",
         "quantity": 150,
         "unit": "g",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "brand: Heinz or Hellmann's"
+        ]
       },
       {
         "name": "Dill",
+        "nameDe": "Dill",
         "quantity": 1,
         "unit": "bunch",
         "optional": false,
-        "note": "or 2 tbsp frozen"
+        "notes": "or 2 tbsp frozen"
       },
       {
         "name": "Toast (white bread)",
+        "nameDe": "Toastbrot",
         "quantity": 1,
         "unit": "pack",
         "optional": false
@@ -153,48 +205,59 @@
     "ingredients": [
       {
         "name": "Minced meat",
+        "nameDe": "Rinderhackfleisch",
         "quantity": 600,
         "unit": "g",
         "optional": false
       },
       {
         "name": "Yellow onion",
+        "nameDe": "Zwiebeln",
         "quantity": 2,
         "unit": "piece",
         "optional": false
       },
       {
         "name": "Cheddar cheese",
+        "nameDe": "Cheddar Scheiben",
         "quantity": 8,
         "unit": "slice",
         "optional": false
       },
       {
         "name": "Bacon",
+        "nameDe": "Bacon",
         "quantity": 8,
         "unit": "slice",
         "optional": false
       },
       {
         "name": "Pickled cucumber",
+        "nameDe": "Gewürzgurken",
         "quantity": 1,
         "unit": "jar",
         "optional": false
       },
       {
         "name": "Burger buns",
+        "nameDe": "Burger Buns",
         "quantity": 1,
         "unit": "pack",
         "optional": false
       },
       {
         "name": "Mayo",
+        "nameDe": "Mayonnaise",
         "quantity": 4,
         "unit": "tbsp",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "brand: Heinz or Hellmann's"
+        ]
       },
       {
         "name": "Tomato",
+        "nameDe": "Tomaten",
         "quantity": 2,
         "unit": "piece",
         "optional": true

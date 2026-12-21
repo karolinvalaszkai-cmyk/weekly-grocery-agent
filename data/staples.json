@@ -1,0 +1,38 @@
+{
+  "weekly": [
+    {
+      "name": "Milk",
+      "nameDe": "Milch"
+    },
+    {
+      "name": "Eggs",
+      "nameDe": "Eier"
+    },
+    {
+      "name": "Bread",
+      "nameDe": "Brot"
+    },
+    {
+      "name": "Bananas",
+      "nameDe": "Bananen"
+    }
+  ],
+  "monthly": [
+    {
+      "name": "Olive oil",
+      "nameDe": "Olivenöl"
+    },
+    {
+      "name": "Coffee",
+      "nameDe": "Kaffee"
+    },
+    {
+      "name": "Toilet paper",
+      "nameDe": "Toilettenpapier"
+    },
+    {
+      "name": "Dishwasher tablets",
+      "nameDe": "Spülmaschinentabs"
+    }
+  ]
+}
