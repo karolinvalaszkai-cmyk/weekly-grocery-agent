@@ -30,13 +30,18 @@ const labels: Record<
 export function MealCard({
   recipe,
   state,
+  week,
 }: {
   recipe: Recipe;
   state: MealCardState;
+  // In the weekly view, one button puts the meal in or takes it out of the week.
+  // It has its own icon and label, so it replaces the state label and actions.
+  week?: { included: boolean; onToggle: () => void };
 }) {
   const titleId = useId();
   const label = labels[state.status];
   const removed = state.status === "rejected";
+  const faded = removed || week?.included === false;
 
   const facts = [
     recipe.cookingTimeMinutes && `${recipe.cookingTimeMinutes} min`,
@@ -51,15 +56,17 @@ export function MealCard({
         alt="" // the meal name is right below
         width={1200}
         height={900}
-        className={`aspect-4/3 w-full rounded-xl object-cover ${removed ? "opacity-40" : ""}`}
+        className={`aspect-4/3 w-full rounded-xl object-cover ${faded ? "opacity-40" : ""}`}
       />
 
-      <p
-        className={`mt-6 flex items-center gap-2 ${label.bold ? "font-bold" : ""}`}
-      >
-        <StateIcon status={state.status} />
-        {label.text}
-      </p>
+      {!week && (
+        <p
+          className={`mt-6 flex items-center gap-2 ${label.bold ? "font-bold" : ""}`}
+        >
+          <StateIcon status={state.status} />
+          {label.text}
+        </p>
+      )}
 
       <h3
         id={titleId}
@@ -70,7 +77,21 @@ export function MealCard({
       <p className="mt-2 text-neutral-600">{facts.join(" · ")}</p>
 
       <div className="mt-6 space-y-6">
-        <StateDetails state={state} titleId={titleId} />
+        {week && state.status === "proposed" ? (
+          <>
+            <p>{state.reason}</p>
+            <Button
+              variant="secondary"
+              describedBy={titleId}
+              onClick={week.onToggle}
+            >
+              <StateIcon status={week.included ? "inWeek" : "notInWeek"} />
+              {week.included ? "In this week" : "Not this week"}
+            </Button>
+          </>
+        ) : (
+          <StateDetails state={state} titleId={titleId} />
+        )}
       </div>
     </article>
   );
