@@ -13,6 +13,7 @@ export type Recipe = {
   name: string;
   photo: string; // path to the photo inside public/
   photoCredit: string; // photographer and licence, empty until photos are chosen
+  cookingTimeMinutes?: number; // left out until the times are known
   portions: number;
   ingredients: Ingredient[];
 };
