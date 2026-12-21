@@ -1,0 +1,204 @@
+[
+  {
+    "id": "svenne-taco",
+    "name": "Svenne taco",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Taco seasoning",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": false
+      },
+      {
+        "name": "Minced meat",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Corn",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "note": "300 g can"
+      },
+      {
+        "name": "Salsa verde",
+        "quantity": 1,
+        "unit": "jar",
+        "optional": false
+      },
+      {
+        "name": "Tortilla chips",
+        "quantity": 200,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "fish-sticks-dill-sauce",
+    "name": "Fish sticks with cold dill sauce",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Fish sticks",
+        "quantity": 16,
+        "unit": "piece",
+        "optional": false,
+        "note": "about 450 g"
+      },
+      {
+        "name": "Crème fraîche",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Saure Sahne",
+        "quantity": 100,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Mayo",
+        "quantity": 2,
+        "unit": "tbsp",
+        "optional": false
+      },
+      {
+        "name": "Dill",
+        "quantity": 1,
+        "unit": "bunch",
+        "optional": false,
+        "note": "or 2 tbsp frozen"
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Green peas (frozen)",
+        "quantity": 300,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "skagen",
+    "name": "Skagen",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Shrimp",
+        "quantity": 400,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Mayo",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Dill",
+        "quantity": 1,
+        "unit": "bunch",
+        "optional": false,
+        "note": "or 2 tbsp frozen"
+      },
+      {
+        "name": "Toast (white bread)",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "smash-burger",
+    "name": "Smash burger",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Minced meat",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yellow onion",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Cheddar cheese",
+        "quantity": 8,
+        "unit": "slice",
+        "optional": false
+      },
+      {
+        "name": "Bacon",
+        "quantity": 8,
+        "unit": "slice",
+        "optional": false
+      },
+      {
+        "name": "Pickled cucumber",
+        "quantity": 1,
+        "unit": "jar",
+        "optional": false
+      },
+      {
+        "name": "Burger buns",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": false
+      },
+      {
+        "name": "Mayo",
+        "quantity": 4,
+        "unit": "tbsp",
+        "optional": false
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": true
+      }
+    ]
+  }
+]
