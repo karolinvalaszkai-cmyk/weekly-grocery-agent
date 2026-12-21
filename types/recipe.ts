@@ -1,9 +1,11 @@
 export type Ingredient = {
   name: string;
+  nameDe: string; // German search term for Rewe
   quantity: number;
   unit: string; // for example "g", "tbsp", "pack", or "piece" for counted items
   optional: boolean; // true if the recipe works without it
-  note?: string; // extra shopping detail, only where needed
+  notes?: string; // extra shopping detail, only where needed
+  preferences?: string[]; // what to look for when choosing a product, for example "lactose-free"
 };
 
 export type Recipe = {
