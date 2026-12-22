@@ -56,7 +56,7 @@ export function MealCard({
         alt="" // the meal name is right below
         width={1200}
         height={900}
-        className={`aspect-4/3 w-full rounded-xl object-cover ${faded ? "opacity-40" : ""}`}
+        className={`aspect-4/3 w-full rounded-base object-cover ${faded ? "opacity-40" : ""}`}
       />
 
       {!week && (
@@ -74,7 +74,7 @@ export function MealCard({
       >
         {recipe.name}
       </h3>
-      <p className="mt-2 text-neutral-600">{facts.join(" · ")}</p>
+      <p className="mt-2 text-muted">{facts.join(" · ")}</p>
 
       <div className="mt-6 space-y-6">
         {week && state.status === "proposed" ? (
@@ -131,11 +131,11 @@ function StateDetails({
         <>
           <dl className="grid grid-cols-2 gap-6">
             <div>
-              <dt className="text-neutral-600">Agent suggested</dt>
+              <dt className="text-muted">Agent suggested</dt>
               <dd className="mt-1">{state.suggested}</dd>
             </div>
             <div>
-              <dt className="text-neutral-600">You chose</dt>
+              <dt className="text-muted">You chose</dt>
               <dd className="mt-1 font-bold">{state.chosen}</dd>
             </div>
           </dl>
@@ -155,7 +155,7 @@ function StateDetails({
             <input
               id={reasonId}
               type="text"
-              className={`mt-2 h-12 w-full rounded-xl border border-black px-4 ${focusRing}`}
+              className={`mt-2 h-12 w-full rounded-base border border-black px-4 ${focusRing}`}
             />
           </div>
           <Actions titleId={titleId} secondary={["Save reason", "Put back"]} />

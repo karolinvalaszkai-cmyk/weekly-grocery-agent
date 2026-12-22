@@ -1,18 +1,41 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Design tokens: the only colours, corner radius, spacing and font the app
+ * can use. They follow the Design rules in CLAUDE.md.
+ * "initial" removes Tailwind's built-in options, so for example text-red-500
+ * does nothing.
+ */
+@theme {
+  /* Colours: black, white and soft greys only */
+  --color-*: initial;
+  --color-background: #ffffff; /* page background */
+  --color-foreground: #171717; /* body text, near-black */
+  --color-muted: oklch(43.9% 0 0); /* secondary text */
+  --color-surface: oklch(97% 0 0); /* hover on secondary buttons */
+  --color-surface-strong: oklch(92.2% 0 0); /* greyed-out buttons */
+  --color-border: oklch(92.2% 0 0); /* thin dividers */
+  --color-black: #000000; /* primary buttons, outlines, focus ring */
+  --color-white: #ffffff; /* text on black, secondary button fill */
+  --color-primary-hover: oklch(26.9% 0 0); /* hover on primary buttons */
+
+  /* Corners: one radius everywhere */
+  --radius-*: initial;
+  --radius-base: 12px;
+
+  /* Spacing: steps of 4px (mt-6 = 24px), plus the gap between sections */
+  --spacing: 0.25rem;
+  --spacing-section: 3rem; /* 48px */
 }
 
+/* "inline" because Geist is loaded by Next.js in app/layout.tsx */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-*: initial;
+  --font-sans: var(--font-geist-sans), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
 }

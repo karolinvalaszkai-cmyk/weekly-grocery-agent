@@ -54,7 +54,7 @@ I'm a product designer learning to code.
   - The weekly view shows 2–3 recipes, each as a large photo card with 4 portions.
   - Use compact rows only in the shopping list and basket.
 - **Components:**
-  - **Corners:** Rounded everywhere, always 12px (`rounded-xl`).
+  - **Corners:** Rounded everywhere, always 12px (`rounded-base`).
   - **Primary button:** Solid black with white text.
   - **Secondary button:** Outlined in black.
   - **Meal card:** Large photo as the hero. The state is shown with an icon, a label and font weight, never colour.

@@ -5,8 +5,8 @@ export const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black";
 
 const styles = {
-  primary: "bg-black text-white hover:bg-neutral-800",
-  secondary: "bg-white hover:bg-neutral-100",
+  primary: "bg-black text-white hover:bg-primary-hover",
+  secondary: "bg-white hover:bg-surface",
 };
 
 export function Button({
@@ -28,7 +28,7 @@ export function Button({
       aria-describedby={describedBy}
       onClick={onClick}
       disabled={disabled}
-      className={`inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-xl border border-black px-6 font-medium disabled:cursor-not-allowed disabled:border-neutral-200 disabled:bg-neutral-200 disabled:text-neutral-600 ${styles[variant]} ${focusRing}`}
+      className={`inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-base border border-black px-6 font-medium disabled:cursor-not-allowed disabled:border-surface-strong disabled:bg-surface-strong disabled:text-muted ${styles[variant]} ${focusRing}`}
     >
       {children}
     </button>
