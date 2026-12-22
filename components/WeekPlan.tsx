@@ -29,7 +29,7 @@ export function WeekPlan({ suggestions }: { suggestions: Suggestion[] }) {
         <h1 className="text-4xl font-bold tracking-tight lg:text-5xl">
           Your week is ready.
         </h1>
-        <p role="status" className="mt-4 text-lg text-neutral-600">
+        <p role="status" className="mt-4 text-lg text-muted">
           {included.length} {included.length === 1 ? "recipe" : "recipes"},{" "}
           {items.size} items. Review it before anything is ordered.
         </p>
@@ -52,7 +52,7 @@ export function WeekPlan({ suggestions }: { suggestions: Suggestion[] }) {
       </main>
 
       {/* Stays at the bottom of the screen while the page scrolls */}
-      <div className="sticky bottom-0 border-t border-neutral-200 bg-white">
+      <div className="sticky bottom-0 border-t border-border bg-background">
         <div className="mx-auto grid w-full max-w-screen-2xl px-6 py-4 lg:justify-end lg:px-12">
           <Button variant="primary" disabled={included.length === 0}>
             {included.length === 0

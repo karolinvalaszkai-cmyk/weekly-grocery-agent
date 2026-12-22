@@ -65,12 +65,12 @@ export default function ComponentsPage() {
   return (
     <main className="mx-auto w-full max-w-6xl px-6 py-12 lg:py-24">
       <h1 className="text-5xl font-bold tracking-tight">Meal card</h1>
-      <p className="mt-4 text-lg text-neutral-600">
+      <p className="mt-4 text-lg text-muted">
         The 7 states a meal can be in while the agent plans and shops.
       </p>
 
       <section className="mt-12">
-        <h2 className="mb-4 text-neutral-600">1. Working</h2>
+        <h2 className="mb-4 text-muted">1. Working</h2>
         <PlanningStatus />
       </section>
 
@@ -81,7 +81,7 @@ export default function ComponentsPage() {
 
           return (
             <section key={title}>
-              <h2 className="mb-4 text-neutral-600">
+              <h2 className="mb-4 text-muted">
                 {index + 2}. {title}
               </h2>
               <MealCard recipe={recipe} state={state} />
