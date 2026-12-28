@@ -2,6 +2,7 @@
   {
     "id": "svenne-taco",
     "name": "Svenne taco",
+    "category": "minced meat",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -74,6 +75,7 @@
   {
     "id": "fish-sticks-dill-sauce",
     "name": "Fish sticks with cold dill sauce",
+    "category": "fish",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -150,6 +152,7 @@
   {
     "id": "skagen",
     "name": "Skagen",
+    "category": "fish",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -198,6 +201,7 @@
   {
     "id": "smash-burger",
     "name": "Smash burger",
+    "category": "minced meat",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -205,7 +209,7 @@
       {
         "name": "Minced meat",
         "nameDe": "Rinderhackfleisch",
-        "quantity": 600,
+        "quantity": 500,
         "unit": "g",
         "optional": false
       },
@@ -221,13 +225,16 @@
         "nameDe": "Cheddar Scheiben",
         "quantity": 8,
         "unit": "slice",
-        "optional": false
+        "optional": false,
+        "preferences": [
+          "pre-cut for burgers"
+        ]
       },
       {
         "name": "Bacon",
         "nameDe": "Bacon",
-        "quantity": 8,
-        "unit": "slice",
+        "quantity": 1,
+        "unit": "pack",
         "optional": false
       },
       {
@@ -252,7 +259,15 @@
         "optional": false,
         "preferences": [
           "brand: Heinz or Hellmann's"
-        ]
+        ],
+        "assumedAtHome": true
+      },
+      {
+        "name": "Lettuce",
+        "nameDe": "Eisbergsalat",
+        "quantity": 1,
+        "unit": "pack",
+        "optional": false
       },
       {
         "name": "Tomato",
@@ -266,6 +281,7 @@
   {
     "id": "meatballs-mashed-potatoes",
     "name": "Meatballs with mashed potatoes",
+    "category": "minced meat",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -394,6 +410,7 @@
   {
     "id": "tuna-corn-bean-salad",
     "name": "Tuna crispy corn bean salad with lime cilantro dressing",
+    "category": "fish",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -485,6 +502,7 @@
   {
     "id": "steak-of-the-day",
     "name": "Steak of the day",
+    "category": "steak",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -521,6 +539,7 @@
   {
     "id": "amatriciana",
     "name": "Amatriciana",
+    "category": "pasta",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -562,6 +581,7 @@
   {
     "id": "carbonara",
     "name": "Carbonara",
+    "category": "pasta",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
@@ -603,6 +623,7 @@
   {
     "id": "bolognese",
     "name": "Bolognese",
+    "category": "pasta",
     "photo": "/images/recipes/placeholder.svg",
     "photoCredit": "",
     "portions": 4,
