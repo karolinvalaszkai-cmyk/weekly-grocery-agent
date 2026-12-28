@@ -15,6 +15,7 @@ export type Recipe = {
   photo: string; // path to the photo inside public/
   photoCredit: string; // photographer and licence, empty until photos are chosen
   cookingTimeMinutes?: number; // left out until the times are known
+  category?: string; // the kind of dish, for example "pasta" or "fish": the agent uses it to pick a varied week
   portions: number;
   ingredients: Ingredient[];
 };
