@@ -15,6 +15,7 @@
   --color-surface: oklch(97% 0 0); /* hover on secondary buttons */
   --color-surface-strong: oklch(92.2% 0 0); /* greyed-out buttons */
   --color-border: oklch(92.2% 0 0); /* thin dividers */
+  --color-placeholder: #e6e6e6; /* photo area until real photos are chosen */
   --color-black: #000000; /* primary buttons, outlines, focus ring */
   --color-white: #ffffff; /* text on black, secondary button fill */
   --color-primary-hover: oklch(26.9% 0 0); /* hover on primary buttons */

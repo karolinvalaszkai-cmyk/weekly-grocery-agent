@@ -2,22 +2,23 @@ import type { Recipe } from "@/types/recipe";
 
 // A stand-in for the agent: picks two recipes from different categories and
 // rotates them week by week. No storage needed, so the same week always gives
-// the same picks, on every device.
+// the same picks, on every device. Swap this file out when the agent is real.
 
 const DAY = 24 * 60 * 60 * 1000;
-const FIRST_MONDAY = Date.UTC(2024, 0, 1); // 1 January 2024 was a Monday
 
-// How many weeks have passed since FIRST_MONDAY. It goes up by one every
-// Monday and never resets at New Year, so the rotation keeps going.
-export function weeksSinceStart(date: Date): number {
-  const today = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
-  return Math.floor((today - FIRST_MONDAY) / (7 * DAY));
+// The ISO week number, 1 to 53. Weeks start on Monday, and week 1 is the week
+// with the year's first Thursday in it.
+export function isoWeek(date: Date): number {
+  const day = new Date(
+    Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()),
+  );
+  // Move to the Thursday of this week: its year is the week's year.
+  day.setUTCDate(day.getUTCDate() + 4 - (day.getUTCDay() || 7));
+  const yearStart = Date.UTC(day.getUTCFullYear(), 0, 1);
+  return Math.ceil(((day.getTime() - yearStart) / DAY + 1) / 7);
 }
 
-export function pickWeek(
-  recipes: Recipe[],
-  week: number,
-): { recipe: Recipe; reason: string }[] {
+export function pickWeek(recipes: Recipe[], week: number): Recipe[] {
   // Group the recipes by category, for example all the pasta together.
   const groups = new Map<string, Recipe[]>();
   for (const recipe of recipes) {
@@ -34,19 +35,14 @@ export function pickWeek(
 
   // Two categories next to each other in that order, one step on each week:
   // fish + minced meat, then minced meat + pasta, then pasta + steak, ...
+  // They are never the same category.
   const first = categories[week % categories.length];
   const second = categories[(week + 1) % categories.length];
 
   // Within a category, the next recipe each week. So if pasta comes up two
   // weeks in a row, it is a different pasta.
-  return [
-    [first, second],
-    [second, first],
-  ].map(([category, other]) => {
+  return [first, second].map((category) => {
     const group = groups.get(category)!;
-    return {
-      recipe: group[week % group.length],
-      reason: `Picked for variety: ${category} this week, next to ${other}.`,
-    };
+    return group[week % group.length];
   });
 }
