@@ -16,7 +16,13 @@ const drawings = {
 
 export type Status = keyof typeof drawings;
 
-export function StateIcon({ status }: { status: Status }) {
+export function StateIcon({
+  status,
+  size = "md",
+}: {
+  status: Status;
+  size?: "sm" | "md"; // sm is 16px, for small buttons
+}) {
   return (
     <svg
       viewBox="0 0 24 24"
@@ -26,7 +32,7 @@ export function StateIcon({ status }: { status: Status }) {
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true" // the label next to it says the same thing
-      className={`size-6 shrink-0 ${status === "working" ? "motion-safe:animate-spin" : ""}`}
+      className={`${size === "sm" ? "size-4" : "size-6"} shrink-0 ${status === "working" ? "motion-safe:animate-spin" : ""}`}
     >
       <path d={drawings[status]} />
     </svg>

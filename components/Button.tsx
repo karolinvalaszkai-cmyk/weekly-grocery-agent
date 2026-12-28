@@ -9,15 +9,28 @@ const styles = {
   secondary: "bg-white hover:bg-surface",
 };
 
+// "toggle" is the fixed-size on/off button on recipe cards. Its label sets its
+// own font weight, so it can show the state.
+const sizes = {
+  default: "min-h-12 px-6 font-medium",
+  toggle: "h-11 w-[167px]",
+};
+
 export function Button({
   variant,
+  size = "default",
   describedBy,
+  label,
+  pressed,
   onClick,
   disabled,
   children,
 }: {
   variant: keyof typeof styles;
+  size?: keyof typeof sizes;
   describedBy?: string; // id of the text that says what the button belongs to
+  label?: string; // read out by screen readers instead of the visible text
+  pressed?: boolean; // only for on/off buttons: tells screen readers if it is on
   onClick?: () => void;
   disabled?: boolean;
   children: ReactNode;
@@ -26,9 +39,11 @@ export function Button({
     <button
       type="button"
       aria-describedby={describedBy}
+      aria-label={label}
+      aria-pressed={pressed}
       onClick={onClick}
       disabled={disabled}
-      className={`inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-base border border-black px-6 font-medium disabled:cursor-not-allowed disabled:border-surface-strong disabled:bg-surface-strong disabled:text-muted ${styles[variant]} ${focusRing}`}
+      className={`inline-flex cursor-pointer items-center justify-center gap-2 rounded-base border border-black disabled:cursor-not-allowed disabled:border-surface-strong disabled:bg-surface-strong disabled:text-muted ${sizes[size]} ${styles[variant]} ${focusRing}`}
     >
       {children}
     </button>

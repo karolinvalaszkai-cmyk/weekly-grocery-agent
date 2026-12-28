@@ -2,7 +2,7 @@ import { cacheLife } from "next/cache";
 import { Steps } from "@/components/Steps";
 import { WeekPlan } from "@/components/WeekPlan";
 import recipeData from "@/data/recipes.json";
-import { pickWeek, weeksSinceStart } from "@/lib/pickWeek";
+import { isoWeek, pickWeek } from "@/lib/pickWeek";
 import type { Recipe } from "@/types/recipe";
 
 const recipes: Recipe[] = recipeData;
@@ -12,16 +12,16 @@ const recipes: Recipe[] = recipeData;
 async function getThisWeek() {
   "use cache";
   cacheLife("hours");
-  return weeksSinceStart(new Date());
+  return isoWeek(new Date());
 }
 
 export default async function WeekPage() {
-  const suggestions = pickWeek(recipes, await getThisWeek());
+  const preselected = pickWeek(recipes, await getThisWeek());
 
   return (
     <>
       <Steps current={1} />
-      <WeekPlan suggestions={suggestions} />
+      <WeekPlan recipes={recipes} preselected={preselected} />
     </>
   );
 }
