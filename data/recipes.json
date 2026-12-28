@@ -142,8 +142,7 @@
         "unit": "g",
         "optional": false,
         "preferences": [
-          "frozen",
-          "not organic"
+          "frozen"
         ]
       }
     ]
@@ -261,6 +260,425 @@
         "quantity": 2,
         "unit": "piece",
         "optional": true
+      }
+    ]
+  },
+  {
+    "id": "meatballs-mashed-potatoes",
+    "name": "Meatballs with mashed potatoes",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Minced meat (beef or mixed)",
+        "nameDe": "Hackfleisch gemischt",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false,
+        "notes": "or Rinderhackfleisch"
+      },
+      {
+        "name": "Egg",
+        "nameDe": "Eier",
+        "quantity": 1,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Yellow onion",
+        "nameDe": "Zwiebeln",
+        "quantity": 0.5,
+        "unit": "piece",
+        "optional": false,
+        "notes": "peeled and grated"
+      },
+      {
+        "name": "Lactose-free milk",
+        "nameDe": "Laktosefreie Milch",
+        "quantity": 50,
+        "unit": "ml",
+        "optional": false,
+        "preferences": [
+          "lactose-free"
+        ]
+      },
+      {
+        "name": "Lactose-free whipping cream",
+        "nameDe": "Schlagsahne laktosefrei",
+        "quantity": 50,
+        "unit": "ml",
+        "optional": false,
+        "preferences": [
+          "lactose-free"
+        ]
+      },
+      {
+        "name": "Breadcrumbs",
+        "nameDe": "Paniermehl",
+        "quantity": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "name": "Butter",
+        "nameDe": "Butter",
+        "quantity": 3,
+        "unit": "tbsp",
+        "optional": false,
+        "assumedAtHome": true
+      },
+      {
+        "name": "Potatoes",
+        "nameDe": "Kartoffeln mehligkochend",
+        "quantity": 1000,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess",
+        "preferences": [
+          "floury (mehligkochend), for mash"
+        ]
+      },
+      {
+        "name": "Lactose-free cream for the sauce",
+        "nameDe": "Schlagsahne laktosefrei",
+        "quantity": 200,
+        "unit": "ml",
+        "optional": false,
+        "notes": "amount is a guess",
+        "preferences": [
+          "lactose-free"
+        ]
+      },
+      {
+        "name": "Lactose-free milk for the mash",
+        "nameDe": "Laktosefreie Milch",
+        "quantity": 150,
+        "unit": "ml",
+        "optional": false,
+        "notes": "amount is a guess",
+        "preferences": [
+          "lactose-free"
+        ]
+      },
+      {
+        "name": "Green peas (frozen)",
+        "nameDe": "Erbsen tiefgekühlt",
+        "quantity": 300,
+        "unit": "g",
+        "optional": true,
+        "notes": "amount is a guess; or pickled cucumber instead",
+        "preferences": [
+          "frozen"
+        ]
+      },
+      {
+        "name": "Pickled cucumber",
+        "nameDe": "Gewürzgurken",
+        "quantity": 1,
+        "unit": "jar",
+        "optional": true,
+        "notes": "amount is a guess; or peas instead"
+      },
+      {
+        "name": "Soy sauce",
+        "nameDe": "Sojasauce",
+        "quantity": 1,
+        "unit": "tbsp",
+        "optional": false,
+        "notes": "amount is a guess",
+        "assumedAtHome": true
+      }
+    ]
+  },
+  {
+    "id": "tuna-corn-bean-salad",
+    "name": "Tuna crispy corn bean salad with lime cilantro dressing",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Tuna",
+        "nameDe": "Thunfisch in Wasser",
+        "quantity": 3,
+        "unit": "can",
+        "optional": false,
+        "preferences": [
+          "canned",
+          "in water"
+        ]
+      },
+      {
+        "name": "Chickpeas",
+        "nameDe": "Kichererbsen Dose",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Black beans",
+        "nameDe": "Schwarze Bohnen Dose",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "notes": "amount is a guess; or another bean"
+      },
+      {
+        "name": "Corn",
+        "nameDe": "Mais Dose",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "notes": "amount is a guess; 300 g can"
+      },
+      {
+        "name": "Cilantro",
+        "nameDe": "Koriander",
+        "quantity": 1,
+        "unit": "bunch",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Lime",
+        "nameDe": "Limetten",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "White cabbage",
+        "nameDe": "Weißkohl",
+        "quantity": 0.5,
+        "unit": "piece",
+        "optional": false,
+        "notes": "amount is a guess; small head or half"
+      },
+      {
+        "name": "Tortilla chips",
+        "nameDe": "Tortilla Chips gesalzen",
+        "quantity": 200,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess",
+        "preferences": [
+          "salted"
+        ]
+      },
+      {
+        "name": "Mayo",
+        "nameDe": "Mayonnaise",
+        "quantity": 4,
+        "unit": "tbsp",
+        "optional": false,
+        "notes": "amount is a guess",
+        "preferences": [
+          "brand: Heinz or Hellmann's"
+        ],
+        "assumedAtHome": true
+      }
+    ]
+  },
+  {
+    "id": "steak-of-the-day",
+    "name": "Steak of the day",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Steak",
+        "nameDe": "Rumpsteak",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false,
+        "notes": "about 200 g per person; or entrecôte or ribeye",
+        "preferences": [
+          "best price"
+        ]
+      },
+      {
+        "name": "Green peppers",
+        "nameDe": "Paprika grün",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": false,
+        "notes": "amount is a guess; or other vegetables"
+      },
+      {
+        "name": "Potatoes",
+        "nameDe": "Kartoffeln",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      }
+    ]
+  },
+  {
+    "id": "amatriciana",
+    "name": "Amatriciana",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "nameDe": "Spaghetti",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Guanciale",
+        "nameDe": "Guanciale",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Canned tomatoes",
+        "nameDe": "Tomaten gehackt Dose",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "notes": "400 g can"
+      },
+      {
+        "name": "Pecorino",
+        "nameDe": "Pecorino Romano",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      }
+    ]
+  },
+  {
+    "id": "carbonara",
+    "name": "Carbonara",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "nameDe": "Spaghetti",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Guanciale",
+        "nameDe": "Guanciale",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Pecorino",
+        "nameDe": "Pecorino Romano",
+        "quantity": 80,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Eggs",
+        "nameDe": "Eier",
+        "quantity": 2,
+        "unit": "piece",
+        "optional": false,
+        "notes": "whole eggs"
+      }
+    ]
+  },
+  {
+    "id": "bolognese",
+    "name": "Bolognese",
+    "photo": "/images/recipes/placeholder.svg",
+    "photoCredit": "",
+    "portions": 4,
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "nameDe": "Spaghetti",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false,
+        "notes": "amount is a guess"
+      },
+      {
+        "name": "Minced meat (pork and beef)",
+        "nameDe": "Hackfleisch gemischt",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Celery",
+        "nameDe": "Staudensellerie",
+        "quantity": 1,
+        "unit": "stick",
+        "optional": false,
+        "notes": "usually sold as a whole bunch"
+      },
+      {
+        "name": "Yellow onion",
+        "nameDe": "Zwiebeln",
+        "quantity": 4,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Carrot",
+        "nameDe": "Karotten",
+        "quantity": 4,
+        "unit": "piece",
+        "optional": false
+      },
+      {
+        "name": "Canned tomatoes",
+        "nameDe": "Tomaten gehackt Dose",
+        "quantity": 1,
+        "unit": "can",
+        "optional": false,
+        "notes": "400 g can"
+      },
+      {
+        "name": "Lactose-free milk",
+        "nameDe": "Laktosefreie Milch",
+        "quantity": 50,
+        "unit": "ml",
+        "optional": false,
+        "preferences": [
+          "lactose-free"
+        ]
+      },
+      {
+        "name": "Soy sauce",
+        "nameDe": "Sojasauce",
+        "quantity": 1,
+        "unit": "tbsp",
+        "optional": false,
+        "notes": "amount is a guess",
+        "assumedAtHome": true
+      },
+      {
+        "name": "Red wine",
+        "nameDe": "Rotwein",
+        "quantity": 100,
+        "unit": "ml",
+        "optional": false,
+        "notes": "amount is a guess",
+        "assumedAtHome": true
       }
     ]
   }

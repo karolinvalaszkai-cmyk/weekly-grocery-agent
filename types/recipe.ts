@@ -6,6 +6,7 @@ export type Ingredient = {
   optional: boolean; // true if the recipe works without it
   notes?: string; // extra shopping detail, only where needed
   preferences?: string[]; // what to look for when choosing a product, for example "lactose-free"
+  assumedAtHome?: boolean; // probably already at home: the agent asks before adding it to the basket
 };
 
 export type Recipe = {
